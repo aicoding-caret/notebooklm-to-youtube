@@ -1,0 +1,10 @@
+version: 1
+categories:
+  - name: content_creation
+    description: "NotebookLM 콘텐츠를 YouTube 비디오 스크립트로 변환하는 작업"
+    keywords: ["youtube", "notebooklm", "script", "video", "콘텐츠", "스크립트", "영상"]
+  - name: project_management
+    description: "프로젝트 설정, 구조 변경 등 관리 작업"
+    keywords: ["setup", "config", "structure", "설정", "구조"]
+notes:
+  - Add workflow categories and references here.

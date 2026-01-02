@@ -1,0 +1,48 @@
+{
+	"project_identity": {
+		"name": "notebooklm-to-youtube",
+		"symbol": "🎥",
+		"nature": "A project to streamline the process of converting content from NotebookLM into YouTube videos.",
+		"philosophy": "Follow standard software engineering practices with a clean, modular structure. Emphasize clear documentation, consistent coding styles, and conventional commits as outlined in AGENTS.md."
+	},
+	"architecture_rules": {
+		"modification_levels": {
+			"L1_independent": [
+				"scripts/",
+				"common/"
+			],
+			"L2_conditional": [
+				"posts/"
+			],
+			"L3_direct": []
+		},
+		"protection_rules": {
+			"protected_directories": [
+				"work-logs/"
+			],
+			"comment_required": "A clear explanation is required for any changes within L2 directories.",
+			"max_changes": "Not specified"
+		}
+	},
+	"ai_workflow": {
+		"knowledge_principle": "AI knowledge = Developer knowledge (1:1 parity)",
+		"mandatory_pre_checks": [
+			"Read caret-rules.json first",
+			"Identify work nature",
+			"Apply minimal-change principles"
+		]
+	},
+	"workflows": {
+		"instruction": "Read workflows on demand. Do not load all at once.",
+		"selection_guide": {
+			"reference": ".agents/context/ai-work-index.yaml",
+			"steps": [
+				"Extract keywords from the user request",
+				"Match the category in ai-work-index.yaml",
+				"Read the matching root quick reference first",
+				"Load the workflow document only if the task still needs details"
+			]
+		},
+		"index": {}
+	}
+}
